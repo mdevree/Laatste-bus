@@ -85,5 +85,13 @@ const PLEKKEN = [
     coords: [48.1645, 7.7417],
     verhaal: "Schrijf hier een herinnering aan deze plek…",
     foto: "fotos/camping-muller-see.jpg"
+  },
+  {
+    naam: "Diergaarde Blijdorp",
+    plaats: "Rotterdam, Nederland",
+    datum: "",
+    coords: [51.9291, 4.4525],
+    verhaal: "Schrijf hier een herinnering aan deze plek…",
+    foto: ""
   }
 ];
